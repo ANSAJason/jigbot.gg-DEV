@@ -1,0 +1,10 @@
+
+<svg xmlns='http://www.w3.org/2000/svg' width='600' height='300' viewBox='0 0 600 300'>
+  <rect width='600' height='300' fill='none'/>
+  <g>
+    <polygon points='50,150 120,40 190,150 120,260' fill='#57AFFF' stroke='#2B4AFA' stroke-width='6'/>
+    <polygon points='220,150 290,40 360,150 290,260' fill='#57AFFF' stroke='#2B4AFA' stroke-width='6'/>
+    <polygon points='390,150 460,40 530,150 460,260' fill='#57AFFF' stroke='#2B4AFA' stroke-width='6'/>
+  </g>
+  <text x='300' y='290' font-size='48' text-anchor='middle' fill='#57AFFF' stroke='#2B4AFA' stroke-width='2'>JIGBOT.gg</text>
+</svg>

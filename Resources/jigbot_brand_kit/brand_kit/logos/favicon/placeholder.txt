@@ -1,0 +1,8 @@
+Insert favicon here.
+
+Suggested filenames:
+- favicon/favicon-16x16.png
+- favicon/favicon-32x32.png
+- favicon/favicon.ico
+
+Generate small PNGs and a .ico pack for browsers.

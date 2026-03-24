@@ -1,0 +1,59 @@
+
+JIGBOT.gg — Brand Kit
+=====================
+
+This downloadable brand kit includes:
+- Typeface guide
+- Color palette guide
+- Logo usage standards
+- File placeholders for inserting final logo artwork
+
+NOTE: Logo artwork files must be added manually because external image files
+from generation tools cannot be directly embedded in this environment.
+
+------------------------------------------------------------
+1. Typeface Guide
+------------------------------------------------------------
+Primary Display Font: Russo One (ALL CAPS)
+Secondary Font: Montserrat (Regular, Medium, Semi-Bold)
+Technical/Monospace Font: Roboto Mono
+
+------------------------------------------------------------
+2. Color Palettes
+------------------------------------------------------------
+Blue Crystal Palette:
+- Light Crystal: #C9EBFF
+- Mid Crystal: #57AFFF
+- Deep Crystal: #2B4AFA
+- Purple Tint: #A45CFF
+- Orange Glow: #FF7A1A
+- Blue Glow: #00C8FF
+
+Gold Crystal Palette:
+- Light Gold: #FFE39B
+- Mid Gold: #F8B133
+- Deep Gold: #C77900
+- Spark Tint: #FFDF5B
+- Gem Blue: #37CFFF
+- Gem Orange: #FF7A1A
+
+------------------------------------------------------------
+3. Logo Usage Guidelines
+------------------------------------------------------------
+- The illustrated logo lettering should never be recreated with fonts.
+- Do not stretch, skew, or recolor the illustrated logos.
+- Use supplied artwork files exactly as delivered (insert into folder below).
+
+------------------------------------------------------------
+4. File Placeholders
+------------------------------------------------------------
+Place your final logo artwork files into the following folder locations:
+- logos/full/
+- logos/jiggg/
+- logos/banner/
+- logos/favicon/
+
+You may export PNG, SVG, or high‑res WebP versions.
+
+------------------------------------------------------------
+Thank you for using JIGBOT.gg branding!

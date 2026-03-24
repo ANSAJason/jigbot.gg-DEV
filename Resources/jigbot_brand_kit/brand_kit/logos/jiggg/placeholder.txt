@@ -1,0 +1,5 @@
+Insert jig.gg logo here.
+
+Suggested filenames:
+- jiggg/jiggg-mark.svg
+- jiggg/jiggg-mark.png

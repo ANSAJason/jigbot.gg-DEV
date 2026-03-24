@@ -1,0 +1,8 @@
+Insert banner logo here.
+
+Suggested filenames (place final artwork here):
+- banner/logo-banner.svg
+- banner/logo-banner.png
+- banner/logo-banner@2x.png
+
+You can move `HorizontalLogo.png` into this folder and rename as needed.

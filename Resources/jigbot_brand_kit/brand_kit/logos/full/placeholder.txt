@@ -1,0 +1,8 @@
+Insert full logo here.
+
+Suggested filenames:
+- full/logo-full.svg
+- full/logo-full.png
+- full/logo-full@2x.png
+
+You can move `BlueLogosPage.png` or `GoldLogosPage.png` into this folder and rename them.

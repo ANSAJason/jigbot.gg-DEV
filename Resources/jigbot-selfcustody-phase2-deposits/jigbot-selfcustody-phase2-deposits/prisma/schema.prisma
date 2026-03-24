@@ -1,0 +1,95 @@
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id            String   @id @default(cuid())
+  discordUserId String   @unique
+  createdAt     DateTime @default(now())
+  balances      Balance[]
+  wallets       WalletAccount[]
+}
+
+model Balance {
+  id        String   @id @default(cuid())
+  user      User     @relation(fields: [userId], references: [id])
+  userId    String
+  asset     String
+  available Decimal  @default(0)
+  locked    Decimal  @default(0)
+  updatedAt DateTime @updatedAt
+  @@unique([userId, asset])
+}
+
+model WalletAccount {
+  id         String   @id @default(cuid())
+  user       User     @relation(fields: [userId], references: [id])
+  userId     String
+  chain      String
+  asset      String
+  address    String
+  memoOrTag  String?
+  createdAt  DateTime @default(now())
+  @@index([chain, address])
+  // Ensure tags are unique per chain when present (XRP-A)
+  @@unique([chain, memoOrTag])
+}
+
+model Transaction {
+  id          String   @id @default(cuid())
+  type        String   // deposit | withdrawal | internal
+  status      String   // pending | completed | failed
+  chain       String?
+  asset       String
+  amount      Decimal
+  feeAmount   Decimal  @default(0)
+  networkFee  Decimal  @default(0)
+  fromUserId  String?
+  toUserId    String?
+  fromAddress String?
+  toAddress   String?
+  txHash      String?
+  idempotency String?  @unique
+  createdAt   DateTime @default(now())
+}
+
+model LedgerEntry {
+  id          String   @id @default(cuid())
+  txId        String
+  userId      String
+  asset       String
+  debit       Decimal  @default(0)
+  credit      Decimal  @default(0)
+  memo        String?
+  createdAt   DateTime @default(now())
+  @@index([txId])
+}
+
+model RedPacket {
+  id          String   @id @default(cuid())
+  creatorId   String
+  asset       String
+  totalAmount Decimal
+  remaining   Decimal
+  totalClaims Int
+  remainingClaims Int
+  mode        String
+  expiresAt   DateTime
+  status      String
+  createdAt   DateTime @default(now())
+}
+
+model RedPacketClaim {
+  id        String   @id @default(cuid())
+  packetId  String
+  userId    String
+  amount    Decimal
+  claimedAt DateTime @default(now())
+  @@unique([packetId, userId])
+}

@@ -1,0 +1,5 @@
+
+// Self-custody Phase 2/3 tasks:
+// - Derive deposit addresses per chain (BIP44/84/49/60/501/144)
+// - Implement watchers for deposits and a withdrawal signer service
+// - Enforce allowlists for USDC/USDT contracts/mints

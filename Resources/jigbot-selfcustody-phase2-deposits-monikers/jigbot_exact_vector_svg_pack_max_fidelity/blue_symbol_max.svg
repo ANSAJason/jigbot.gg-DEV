@@ -1,0 +1,92 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='138' height='75' viewBox='0 0 138 75' shape-rendering='geometricPrecision'>
+<metadata>jigbot.gg max-fidelity vectorization (auto-traced)</metadata>
+<path fill="#fefefe" fill-rule="evenodd" d="M 29 49 L 29 50 L 30 50 L 30 49 Z M 116 45 L 116 46 L 117 45 L 119 46 L 117 44 Z M 20 44 L 21 46 L 23 45 L 24 46 L 23 45 L 22 46 Z M 60 4 L 58 5 L 58 6 L 60 6 L 59 5 Z"/>
+<path fill="#fde327" fill-rule="evenodd" d="M 102 57 L 106 61 L 107 59 L 108 60 L 108 59 L 106 59 L 105 60 Z M 105 56 L 106 57 L 107 56 Z M 29 56 L 25 60 L 27 61 L 26 60 L 28 59 L 29 61 L 30 60 L 31 62 L 32 61 L 31 61 L 28 57 Z M 31 55 L 32 56 L 31 57 L 33 59 L 32 57 L 33 56 L 34 57 L 35 56 L 32 56 Z"/>
+<path fill="#fbfbfa" fill-rule="evenodd" d="M 57 8 L 54 9 L 57 9 Z M 65 4 L 64 4 L 64 6 L 63 7 L 60 8 L 62 7 L 64 7 L 64 5 Z"/>
+<path fill="#fcfef1" fill-rule="evenodd" d="M 71 19 L 70 20 L 73 22 L 71 24 L 70 24 L 68 22 L 68 19 L 67 19 L 68 20 L 68 22 L 66 23 L 67 24 L 66 26 L 67 27 L 66 29 L 67 30 L 69 30 L 68 29 L 68 26 L 67 25 L 67 23 L 68 22 L 69 24 L 71 24 L 72 25 L 70 28 L 71 28 L 71 27 L 73 26 L 72 25 L 72 23 L 73 22 L 71 20 Z M 64 14 L 67 17 L 70 17 L 69 16 L 70 15 L 69 13 L 67 14 Z M 66 15 L 67 14 L 68 15 L 67 16 Z"/>
+<path fill="#1f0811" fill-rule="evenodd" d="M 106 35 L 107 36 L 106 37 L 107 37 L 108 36 Z"/>
+<path fill="#030427" fill-rule="evenodd" d="M 10 47 L 9 47 L 9 49 Z M 16 39 L 14 43 L 17 40 Z M 15 40 L 16 39 L 17 40 L 16 41 Z M 34 38 L 35 39 L 35 41 L 36 43 L 38 45 L 40 45 L 45 50 L 46 50 L 44 48 L 43 48 L 42 46 L 39 43 L 37 44 L 36 43 L 37 41 L 36 42 Z M 45 15 L 42 17 L 43 17 Z M 41 15 L 39 17 L 40 19 L 41 19 L 39 18 Z"/>
+<path fill="#dfe2e1" fill-rule="evenodd" d="M 126 29 L 126 31 L 125 32 L 127 32 L 128 33 L 127 35 L 126 34 L 127 35 L 129 33 L 127 32 Z"/>
+<path fill="#0534be" fill-rule="evenodd" d="M 42 38 L 43 40 L 42 42 L 41 41 L 42 42 L 43 41 L 44 43 L 45 42 L 47 42 L 43 40 Z M 43 41 L 44 40 L 45 41 L 44 42 Z M 45 34 L 46 35 L 44 36 L 49 40 L 49 42 L 51 42 L 50 40 L 50 38 L 51 37 L 52 38 L 48 34 Z M 48 39 L 49 38 L 50 39 L 49 40 Z M 49 37 L 50 36 L 51 37 L 50 38 Z M 48 36 L 49 35 L 50 36 L 49 37 Z M 56 23 L 54 24 Z"/>
+<path fill="#475aa1" fill-rule="evenodd" d="M 129 50 L 129 51 L 131 52 Z M 22 40 L 23 42 Z"/>
+<path fill="#4f4457" fill-rule="evenodd" d="M 104 45 L 103 45 L 102 47 L 103 47 Z M 32 44 L 33 45 L 32 46 L 33 47 L 35 47 Z M 32 46 L 33 45 L 34 46 L 33 47 Z M 109 41 L 106 44 L 107 44 Z M 116 40 L 114 39 L 112 41 L 114 40 Z"/>
+<path fill="#fdea0c" fill-rule="evenodd" d="M 74 61 L 73 60 L 71 62 L 70 62 L 69 64 L 66 64 L 64 62 L 67 65 L 69 65 L 70 66 L 74 62 Z M 73 60 L 74 62 L 72 64 L 71 62 Z M 68 53 L 67 55 Z M 77 16 L 76 18 L 81 24 L 78 21 L 79 20 L 76 18 Z"/>
+<path fill="#5f1f12" fill-rule="evenodd" d="M 104 64 L 105 65 L 104 66 L 105 65 L 107 66 Z M 32 64 L 32 66 L 33 65 L 34 67 L 34 65 Z M 90 54 L 93 57 L 95 58 L 94 59 L 95 58 L 97 60 L 95 58 L 96 56 L 95 58 L 92 56 L 93 55 L 92 54 L 91 55 Z M 91 55 L 92 54 L 93 55 L 92 56 Z"/>
+<path fill="#08114d" fill-rule="evenodd" d="M 23 30 L 22 32 L 24 33 L 22 36 L 24 37 L 25 36 L 24 34 L 25 32 L 24 33 L 23 32 Z M 23 35 L 24 34 L 25 35 L 24 36 Z"/>
+<path fill="#ede8e2" fill-rule="evenodd" d="M 71 4 L 71 7 L 72 8 L 75 8 L 76 9 L 80 7 L 75 7 L 74 6 L 72 6 Z"/>
+<path fill="#d6d2cb" fill-rule="evenodd" d="M 11 32 L 9 33 L 10 34 L 8 38 L 10 34 L 11 36 Z M 80 9 L 79 8 L 77 9 Z"/>
+<path fill="#585360" fill-rule="evenodd" d="M 115 41 L 113 42 L 111 42 L 110 43 L 112 42 L 114 42 Z"/>
+<path fill="#0a0b38" fill-rule="evenodd" d="M 14 40 L 11 43 L 13 44 L 12 43 Z M 18 37 L 16 40 L 17 41 L 16 40 L 18 38 Z M 117 38 L 119 37 L 120 38 L 119 39 L 120 38 L 123 41 L 120 38 L 119 36 Z"/>
+<path fill="#762d15" fill-rule="evenodd" d="M 38 60 L 35 61 L 35 62 L 33 63 L 34 63 L 36 61 L 38 62 Z M 97 57 L 96 58 L 98 59 L 99 61 L 99 63 L 100 62 L 99 61 L 99 58 Z M 46 55 L 44 55 L 44 57 L 46 58 L 45 59 L 47 57 Z M 45 57 L 46 56 L 47 57 L 46 58 Z"/>
+<path fill="#262d55" fill-rule="evenodd" d="M 16 28 L 17 29 L 19 27 L 18 28 L 16 27 Z M 16 28 L 17 27 L 18 28 L 17 29 Z"/>
+<path fill="#fb6f02" fill-rule="evenodd" d="M 86 48 L 85 49 L 86 50 L 87 49 Z M 85 49 L 86 48 L 87 49 L 86 50 Z M 75 47 L 76 49 L 78 48 L 79 49 L 78 48 L 79 47 L 77 49 Z M 82 16 L 82 17 L 83 17 L 83 16 Z"/>
+<path fill="#3b4067" fill-rule="evenodd" d="M 17 30 L 17 32 L 18 32 Z M 118 23 L 119 25 L 118 27 L 120 25 L 121 26 L 120 28 L 121 30 L 120 29 L 122 26 L 123 27 L 119 23 Z M 118 24 L 119 23 L 120 24 L 119 25 Z M 18 23 L 20 24 Z"/>
+<path fill="#0e010c" fill-rule="evenodd" d="M 55 56 L 54 57 L 55 57 L 58 60 L 58 61 L 58 59 Z M 100 48 L 103 49 L 102 48 Z M 99 42 L 97 44 L 98 45 L 99 45 L 98 43 Z M 97 44 L 98 43 L 99 44 L 98 45 Z"/>
+<path fill="#9a9394" fill-rule="evenodd" d="M 16 33 L 15 35 L 13 33 L 13 32 L 12 32 L 12 33 L 14 34 L 12 37 L 14 35 L 15 35 Z"/>
+<path fill="#099ef5" fill-rule="evenodd" d="M 50 28 L 52 29 Z M 53 20 L 53 21 L 55 22 L 56 21 L 55 22 L 54 20 Z M 44 18 L 43 20 L 44 21 L 44 25 L 44 22 L 45 21 L 46 23 L 49 25 L 49 24 L 47 23 L 49 20 L 48 21 L 47 20 L 45 20 Z"/>
+<path fill="#fdd607" fill-rule="evenodd" d="M 78 58 L 75 61 L 76 61 L 78 59 Z M 83 27 L 83 30 L 84 29 L 86 30 L 84 29 Z M 80 14 L 78 15 L 78 17 L 80 15 Z"/>
+<path fill="#63e8f9" fill-rule="evenodd" d="M 60 23 L 59 25 L 60 26 L 60 28 L 59 29 L 60 29 L 61 31 L 62 31 L 60 27 L 60 26 L 62 24 Z M 60 24 L 61 23 L 62 24 L 61 25 Z M 49 15 L 48 14 L 47 16 Z"/>
+<path fill="#020539" fill-rule="evenodd" d="M 27 31 L 26 31 L 25 33 L 26 33 Z M 22 31 L 20 33 L 20 34 Z M 42 18 L 41 16 L 41 17 L 39 19 L 38 18 L 37 19 L 35 18 L 36 19 L 35 20 L 37 20 L 39 19 L 40 20 L 39 21 L 40 21 L 39 19 L 40 18 Z M 46 12 L 44 14 L 44 15 Z"/>
+<path fill="#302145" fill-rule="evenodd" d="M 83 62 L 84 63 L 82 62 L 79 65 L 80 66 L 80 64 L 82 62 Z M 51 61 L 53 62 L 54 61 L 55 62 L 52 60 Z"/>
+<path fill="#9af0f5" fill-rule="evenodd" d="M 63 25 L 61 26 L 61 27 L 63 31 L 64 31 L 62 29 L 63 28 L 62 26 Z M 63 18 L 63 19 L 64 19 L 64 18 Z"/>
+<path fill="#c3bbb4" fill-rule="evenodd" d="M 10 35 L 10 37 L 8 39 L 9 40 L 13 37 L 12 38 L 10 36 Z M 10 38 L 11 37 L 12 38 L 11 39 Z"/>
+<path fill="#0b68dc" fill-rule="evenodd" d="M 38 34 L 45 40 L 46 39 L 45 38 L 43 38 L 40 35 L 40 34 Z M 44 39 L 45 38 L 46 39 L 45 40 Z M 54 23 L 52 25 L 53 28 L 56 25 L 56 24 L 54 25 L 53 24 Z"/>
+<path fill="#33e6fd" fill-rule="evenodd" d="M 59 24 L 55 28 L 58 26 L 59 28 L 59 26 L 58 25 Z"/>
+<path fill="#08bafb" fill-rule="evenodd" d="M 56 29 L 53 30 L 54 31 L 56 30 Z M 41 27 L 40 28 L 43 31 L 43 28 Z M 48 23 L 49 23 L 50 25 L 50 24 L 52 22 L 54 22 L 55 20 L 54 22 L 53 22 L 52 20 L 50 20 L 49 21 L 48 20 L 49 21 Z"/>
+<path fill="#0716ab" fill-rule="evenodd" d="M 59 33 L 51 33 L 50 34 L 53 36 L 51 38 L 49 36 L 51 38 L 51 40 L 52 41 L 52 44 L 52 43 L 54 42 L 54 40 L 53 39 L 55 37 L 56 37 Z M 52 40 L 53 39 L 54 40 L 53 41 Z M 51 38 L 52 37 L 54 38 L 53 39 Z M 53 34 L 54 33 L 57 33 L 58 34 L 57 35 L 54 35 Z"/>
+<path fill="#9a0712" fill-rule="evenodd" d="M 91 37 L 90 37 L 88 39 L 87 38 L 84 44 L 86 42 L 87 43 L 89 42 L 91 40 L 90 41 L 88 40 L 90 37 L 91 38 Z M 87 41 L 88 40 L 89 41 L 88 42 Z M 97 35 L 94 35 L 93 36 L 94 37 L 93 38 L 94 38 Z M 94 36 L 95 35 L 96 36 L 95 37 Z"/>
+<path fill="#190925" fill-rule="evenodd" d="M 99 18 L 97 19 L 98 20 Z"/>
+<path fill="#28d5fa" fill-rule="evenodd" d="M 40 29 L 40 30 L 42 31 Z M 43 27 L 44 28 L 44 30 L 45 30 L 45 29 Z M 54 16 L 52 15 L 51 16 L 49 16 L 49 17 L 51 16 Z"/>
+<path fill="#fa6102" fill-rule="evenodd" d="M 73 43 L 74 44 L 74 46 L 75 46 L 77 48 L 77 47 L 76 47 L 74 45 L 74 43 Z"/>
+<path fill="#d1f5f4" fill-rule="evenodd" d="M 48 29 L 48 30 L 46 31 L 49 32 L 49 29 Z M 38 29 L 37 30 L 37 32 L 38 31 L 37 30 Z M 64 28 L 63 29 L 64 30 Z M 62 18 L 61 19 L 63 21 L 62 22 L 63 21 L 62 20 Z M 49 14 L 53 14 L 54 15 L 51 13 Z"/>
+<path fill="#fff389" fill-rule="evenodd" d="M 77 30 L 75 29 L 74 31 L 72 31 L 77 31 Z M 75 25 L 75 27 L 76 26 L 78 26 L 79 27 L 80 26 L 78 24 L 76 24 Z M 78 26 L 79 25 L 80 26 L 79 27 Z M 77 25 L 78 24 L 79 25 L 78 26 Z"/>
+<path fill="#a5461c" fill-rule="evenodd" d="M 37 51 L 39 52 L 41 52 L 42 54 L 43 53 L 39 50 Z"/>
+<path fill="#db2103" fill-rule="evenodd" d="M 80 38 L 78 39 L 79 40 L 78 42 L 79 41 L 80 42 L 81 41 L 80 42 L 79 41 Z M 78 39 L 79 38 L 80 39 L 79 40 Z"/>
+<path fill="#f95001" fill-rule="evenodd" d="M 75 44 L 75 45 L 76 46 L 77 45 L 78 47 L 78 46 Z M 98 39 L 96 39 L 95 41 L 94 40 L 93 41 L 94 43 L 91 45 L 93 44 L 94 42 L 97 39 Z M 93 41 L 94 40 L 95 41 L 94 42 Z M 86 22 L 83 23 L 84 23 L 85 25 L 85 23 Z"/>
+<path fill="#503645" fill-rule="evenodd" d="M 109 37 L 105 41 L 105 43 L 104 44 L 105 44 L 105 43 L 107 41 L 109 42 L 111 41 Z M 107 39 L 109 38 L 110 39 L 110 41 L 109 42 Z"/>
+<path fill="#fcfefa" fill-rule="evenodd" d="M 68 24 L 68 25 L 70 26 L 69 27 L 70 30 L 71 29 L 69 28 L 70 27 L 70 25 Z M 67 22 L 65 23 L 66 25 L 65 23 Z M 69 21 L 70 23 Z M 114 18 L 113 18 L 112 21 L 113 21 L 112 20 Z M 61 14 L 63 15 Z"/>
+<path fill="#3a458a" fill-rule="evenodd" d="M 24 43 L 25 44 L 26 43 L 30 47 L 27 43 L 28 42 L 27 41 L 27 42 L 25 44 Z"/>
+<path fill="#ee2f01" fill-rule="evenodd" d="M 85 34 L 84 33 L 85 32 L 84 33 L 82 33 Z M 95 27 L 95 28 L 97 29 L 96 27 Z"/>
+<path fill="#e03205" fill-rule="evenodd" d="M 98 36 L 99 37 L 100 36 Z M 86 36 L 84 35 L 84 36 L 82 37 L 84 37 Z"/>
+<path fill="#ffeb13" fill-rule="evenodd" d="M 80 28 L 80 29 L 81 29 L 83 31 L 81 29 L 81 28 Z"/>
+<path fill="#0681eb" fill-rule="evenodd" d="M 45 22 L 45 25 L 48 26 L 49 28 L 50 27 L 52 28 L 51 26 L 49 26 L 47 25 L 45 23 Z M 43 22 L 42 24 L 43 24 Z"/>
+<path fill="#d96311" fill-rule="evenodd" d="M 36 52 L 41 55 L 40 53 L 38 53 Z M 96 52 L 97 51 L 98 52 L 99 51 L 97 51 Z"/>
+<path fill="#627cb1" fill-rule="evenodd" d="M 32 15 L 31 17 L 32 17 Z"/>
+<path fill="#d31402" fill-rule="evenodd" d="M 101 32 L 100 32 L 100 34 Z"/>
+<path fill="#f5fdfb" fill-rule="evenodd" d="M 66 20 L 65 20 L 63 22 L 64 24 L 63 26 L 64 25 L 66 28 L 65 29 L 66 28 L 64 25 L 64 23 L 66 21 Z M 57 15 L 57 16 L 58 16 L 60 18 L 60 19 L 64 16 L 62 16 L 61 18 L 58 16 L 60 14 L 58 14 Z"/>
+<path fill="#f44701" fill-rule="evenodd" d="M 76 42 L 75 43 L 76 44 Z"/>
+<path fill="#0b1664" fill-rule="evenodd" d="M 28 36 L 28 37 L 29 37 L 29 36 Z M 36 21 L 37 22 L 37 24 L 38 24 L 37 23 L 38 22 Z"/>
+<path fill="#8d8284" fill-rule="evenodd" d="M 13 31 L 15 34 L 14 31 Z"/>
+<path fill="#313870" fill-rule="evenodd" d="M 30 40 L 32 41 Z M 21 27 L 20 27 L 20 28 L 18 30 L 19 31 L 20 31 L 22 29 Z M 21 27 L 22 29 L 20 31 L 19 31 L 18 30 Z"/>
+<path fill="#332a47" fill-rule="evenodd" d="M 33 44 L 37 46 L 36 47 L 37 46 L 35 44 Z"/>
+<path fill="#5b5e7e" fill-rule="evenodd" d="M 109 43 L 107 45 L 109 45 Z"/>
+<path fill="#465089" fill-rule="evenodd" d="M 23 39 L 24 41 Z"/>
+<path fill="#48366a" fill-rule="evenodd" d="M 51 62 L 51 64 L 53 63 L 55 66 L 57 65 L 56 64 L 55 65 L 54 64 L 54 62 L 52 64 Z M 64 34 L 62 35 Z"/>
+<path fill="#7a82a2" fill-rule="evenodd" d="M 31 14 L 30 15 L 28 15 L 29 17 L 31 15 Z"/>
+<path fill="#af080b" fill-rule="evenodd" d="M 86 43 L 85 45 L 83 46 L 82 48 L 83 48 L 85 46 Z M 84 39 L 82 39 L 83 41 Z M 90 40 L 92 39 L 93 37 L 92 37 L 91 39 L 89 37 L 90 38 Z"/>
+<path fill="#43224e" fill-rule="evenodd" d="M 59 41 L 57 43 L 57 45 L 55 47 L 54 46 L 56 48 L 56 49 L 56 46 L 57 45 L 57 43 L 59 42 Z"/>
+<path fill="#f75a01" fill-rule="evenodd" d="M 80 35 L 78 34 L 79 36 L 78 37 L 76 35 L 76 37 L 78 37 Z"/>
+<path fill="#73302c" fill-rule="evenodd" d="M 42 62 L 40 61 L 37 64 L 36 63 L 35 65 L 36 63 L 37 64 L 38 63 L 40 64 L 40 63 Z"/>
+<path fill="#6a211b" fill-rule="evenodd" d="M 39 59 L 40 60 L 39 61 L 40 60 L 41 61 L 43 60 L 40 60 Z"/>
+<path fill="#1156c8" fill-rule="evenodd" d="M 43 33 L 44 34 L 41 37 L 41 38 L 42 36 L 44 37 L 43 36 L 44 34 L 45 35 Z"/>
+<path fill="#fcfdbe" fill-rule="evenodd" d="M 71 17 L 72 18 L 72 20 L 75 23 L 74 24 L 74 30 L 75 28 L 74 27 L 74 25 L 75 23 L 72 20 L 74 18 L 72 18 Z"/>
+<path fill="#fdfb67" fill-rule="evenodd" d="M 76 27 L 76 29 L 77 28 L 79 29 Z M 77 21 L 77 23 L 78 22 Z"/>
+<path fill="#b3bbca" fill-rule="evenodd" d="M 110 18 L 108 19 Z"/>
+<path fill="#06010f" fill-rule="evenodd" d="M 53 58 L 55 59 L 54 60 L 56 59 Z M 49 52 L 50 53 L 49 54 L 51 55 L 52 54 Z M 49 54 L 50 53 L 52 54 L 51 55 Z"/>
+<path fill="#f58607" fill-rule="evenodd" d="M 36 53 L 38 55 L 40 55 Z"/>
+<path fill="#1743b5" fill-rule="evenodd" d="M 43 43 L 49 46 L 49 44 L 48 43 L 45 43 L 44 44 Z M 45 44 L 46 43 L 47 44 L 46 45 Z"/>
+<path fill="#b4150a" fill-rule="evenodd" d="M 63 42 L 61 44 L 61 46 L 60 47 L 62 45 L 62 43 Z M 85 37 L 84 38 L 85 39 L 84 41 L 85 40 Z"/>
+<path fill="#fcee66" fill-rule="evenodd" d="M 70 32 L 69 34 L 70 35 L 69 37 L 70 36 L 69 34 Z"/>
+<path fill="#25bff5" fill-rule="evenodd" d="M 56 28 L 57 30 L 59 30 L 58 28 Z"/>
+<path fill="#5c699e" fill-rule="evenodd" d="M 108 11 L 109 12 L 109 14 L 110 13 L 111 14 L 111 13 L 110 13 Z"/>
+<path fill="#233390" fill-rule="evenodd" d="M 111 68 L 108 70 L 109 70 Z M 62 33 L 61 33 L 60 35 Z"/>
+<path fill="#100a73" fill-rule="evenodd" d="M 60 37 L 58 37 L 54 39 L 53 38 L 56 42 L 55 44 L 54 43 L 55 46 L 55 44 L 57 42 L 57 41 L 59 40 Z M 55 39 L 56 38 L 57 39 L 56 40 Z"/>
+<path fill="#f6f8da" fill-rule="evenodd" d="M 72 27 L 72 28 L 73 28 L 73 27 Z M 71 22 L 71 23 L 72 22 L 73 23 L 73 25 L 74 23 Z M 71 15 L 72 17 L 71 18 L 73 17 Z"/>
+<path fill="#172692" fill-rule="evenodd" d="M 60 33 L 57 37 L 59 36 L 59 34 Z M 33 24 L 31 25 L 29 25 L 30 26 Z"/>
+<path fill="#1b020c" fill-rule="evenodd" d="M 86 55 L 84 56 L 82 58 L 82 59 L 83 57 Z"/>
+<path fill="#84433a" fill-rule="evenodd" d="M 54 49 L 54 50 L 56 51 L 56 50 Z"/>
+<path fill="#810c1a" fill-rule="evenodd" d="M 63 39 L 62 39 L 58 47 L 59 47 L 58 46 L 60 45 L 59 44 L 61 43 Z"/>
+<path fill="#0324ab" fill-rule="evenodd" d="M 39 22 L 40 25 L 41 23 L 40 24 Z"/>
+<path fill="#7c2117" fill-rule="evenodd" d="M 92 53 L 94 55 L 94 56 L 95 54 L 97 55 L 96 55 L 93 52 Z"/>
+<path fill="#01095d" fill-rule="evenodd" d="M 27 33 L 28 34 L 30 33 Z"/>
+</svg>

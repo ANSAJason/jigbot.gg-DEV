@@ -1,0 +1,45 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Transaction {
+  id          String   @id @default(cuid())
+  type        String
+  status      String
+  asset       String
+  amount      Decimal
+  feeAmount   Decimal  @default(0)
+  networkFee  Decimal  @default(0)
+  toAddress   String?
+  memoOrTag   String?
+  usdValue    Decimal  @default(0)
+  createdAt   DateTime @default(now())
+}
+
+model ApprovalRequest {
+  id             String   @id @default(cuid())
+  txId           String   @unique
+  messageId      String
+  channelId      String
+  requiredCount  Int
+  approveCount   Int      @default(0)
+  rejectCount    Int      @default(0)
+  status         String
+  createdAt      DateTime @default(now())
+  actions        ApprovalAction[]
+}
+
+model ApprovalAction {
+  id            String   @id @default(cuid())
+  requestId     String
+  request       ApprovalRequest @relation(fields: [requestId], references: [id])
+  discordUserId String
+  action        String
+  createdAt     DateTime @default(now())
+  @@unique([requestId, discordUserId])
+}

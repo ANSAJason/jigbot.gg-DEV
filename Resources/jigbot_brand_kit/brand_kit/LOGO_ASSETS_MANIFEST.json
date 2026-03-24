@@ -1,0 +1,7 @@
+{
+  "full": ["full/logo-full.svg", "full/logo-full.png", "BlueLogosPage.png", "GoldLogosPage.png"],
+  "banner": ["banner/logo-banner.svg", "banner/logo-banner.png", "HorizontalLogo.png"],
+  "favicon": ["favicon/favicon-32x32.png", "favicon/favicon-16x16.png", "favicon/favicon.ico"],
+  "jiggg": ["jiggg/jiggg-mark.svg", "jiggg/jiggg-mark.png"],
+  "notes": "Place high-resolution SVGs and web-optimized PNG/WebP versions into the matching folders under Resources/jigbot_brand_kit/brand_kit/logos. Existing files (BlueLogosPage.png, GoldLogosPage.png, HorizontalLogo.png) are listed and may be renamed/moved into the suggested folders."
+}
